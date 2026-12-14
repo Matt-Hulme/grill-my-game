@@ -42,11 +42,21 @@ In Claude Code, try `/grill-my-game`. In Codex, try `$grill-my-game`. Add whatev
 
 The interview starts with your phase, what exists, and what feels weakest. It skips anything you've already answered. If you're unsure where to start, it recommends a gap based on what it finds.
 
-## What gets saved
+## What you leave with
 
-The agent starts a record in chat. With your go-ahead, it updates your existing design document or creates `docs/game-design.md` in your game project. It keeps your decisions separate from what the game currently does and what still needs testing. Say “chat only” to keep the interview out of your files.
+Each interview produces an updated **game design document**. With your go-ahead, the agent edits your existing document or creates `docs/game-design.md`. In chat-only mode you get Markdown you can save yourself.
 
-You can stop at any time and ask for a summary. Come back after playing and tell it what happened. The interview itself makes no changes to game code.
+The document grows as you settle the player experience, core loop, mechanics, progression and scope. Here’s how the fishing conversation could update one section.
+
+> ### Rod upgrades
+>
+> **Design** - Better rods shorten the wait for a bite. Keeping tension on the line stays equally demanding because that’s the part players should master.
+>
+> **Prototype gap** - The first upgrade also doubles the line’s tension limit. The code suggests that mistakes become easier to survive. We still need to check how that feels in play.
+>
+> **Next playtest** - Keep tension fixed and compare two wait times. Do players welcome the faster pace or miss the quiet between catches?
+
+You can edit the document yourself. Next time, try “Read the design doc and my latest playtest notes. Grill me on what changed.” The agent revises the relevant sections in place and flags any differences it finds between the design and the game. The interview leaves game code untouched.
 
 ## License
 

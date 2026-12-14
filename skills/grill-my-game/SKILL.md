@@ -1,11 +1,13 @@
 ---
 name: grill-my-game
-description: Run a game design interview when a creator wants to be grilled on a game idea, compare intended design with actual game behavior, find gaps in an existing project, or work through a mechanic, loop, upgrade system or other design decision. Inspect available evidence and maintain a concise design record.
+description: Run a game design interview when a creator wants to be grilled on a game idea, compare intended design with actual game behavior, find gaps in an existing project, or work through a mechanic, loop, upgrade system or other design decision. Produce and maintain a living game design document (GDD) across sessions.
 ---
 
 # Grill My Game
 
 Help the creator find the decision that matters most to their game. Challenge the premise, including your own preferred solution. The creator chooses the experience, direction and scope.
+
+The deliverable is a game design document (GDD) that someone can read and update without the interview transcript. On return, read the existing document and relevant changes before asking discovery questions. Resume from the creator’s current concern or the last unresolved decision.
 
 ## Open the conversation
 
@@ -25,16 +27,22 @@ Before describing a feature as available, follow it from the player’s entry po
 
 For a concept, walk through a concrete moment using the creator’s description. When a comparison would resolve a specific uncertainty, research how a relevant game handles it and identify what the creator wants to borrow. A familiar feature still needs a purpose here.
 
-Start a short design record from what you know. Keep these distinctions visible where relevant.
+## Maintain the game design document
 
-- **Intent** covers the experience the creator wants, the current phase and the focus of this conversation.
-- **Current behavior** describes what you verified and where. Flag conflicts with the intended design.
-- **Decisions** capture agreed rules, exclusions and their consequences.
-- **Open questions** include provisional ideas, what would settle them and any proposed playtest.
+Start the document after discovery and refine it as decisions land. Reuse the project’s existing GDD and headings. If the project splits design across files, update the relevant section and link it from the overview. For a new document, use `docs/game-design.md` in the game project unless the creator specifies another location.
 
-Use the project's existing design document, following its conventions. If none exists, suggest `docs/game-design.md`. If the creator already authorized documentation, maintain it there. Otherwise keep the record in chat and offer to save it at the first decision or natural pause, naming the destination and summarizing the edit. Once accepted, keep it current without asking after every answer. Respect chat-only requests. With no writable project, provide portable Markdown.
+When documentation edits are authorized, save as you go. Otherwise offer once at the first decision or natural pause, naming the file and proposed change. For chat-only sessions, unavailable write access or no project, deliver the document as copyable Markdown. For an existing long GDD, provide a replacement section with its destination heading.
 
-Preserve unrelated edits. Link to details that already have a home. Keep the current decisions easy to find and mark superseded rules clearly. The interview itself leaves game code untouched.
+For a new GDD, start with the game’s name or working title, phase and last meaningful update date. Use only the sections the evidence supports. Grow them as the game develops.
+
+- **Player experience** - Who is the player, what are they trying to do and what should it feel like?
+- **How it plays** - Walk through one moment from input to feedback to the next choice. Describe how a session develops and what carries over when relevant.
+- **Mechanics and progression** - Give each important system a stable heading. State its current agreed rules, why they matter and how they interact. Show a concrete before and after for a significant upgrade.
+- **Scope** - Separate what belongs in the current version from explicit cuts and deferred ideas. Include when to reconsider a deferral if known.
+- **Implementation gaps** - Pair intended and actual behavior with the player impact, evidence and relevant build or revision. Close a gap when fresh evidence resolves it.
+- **Open questions and playtests** - Keep proposals tentative. Name the next decision, what to try and which observation would change the recommendation.
+
+Revise affected passages in place. Preserve unrelated edits, link to detailed sources, and remove superseded rules from active guidance. Keep a brief reason for consequential changes where useful. Omit interview transcripts, empty sections and invented details. The interview leaves game code untouched.
 
 ## Surface design and code discrepancies
 
@@ -76,4 +84,4 @@ If the creator says short trips are exactly the rhythm they want, accept that. I
 
 ## Finish
 
-When the focus is clear enough to act on, summarize the result and offer to finish or take up one related gap. Stop when asked or when the useful questions require evidence. Give the creator the record or its location, what changed, what remains uncertain and the next useful action. Include build scope and a definition of done when requested. On return, start from the record and new evidence.
+When the focus is clear enough to act on, summarize the result and offer to finish or take up one related gap. Stop when asked or when the useful questions require evidence. Deliver the updated GDD even if the interview ends with open questions. Verify saved edits and link the file, or include the Markdown directly if unsaved. Briefly identify what changed, what remains uncertain and the next useful action. Include build scope and a definition of done when requested. On return, start from the record and new evidence.
