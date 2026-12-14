@@ -14,6 +14,14 @@ A game design interview for Claude Code and Codex. Bring a rough idea, a half-bu
 > **Grill My Game**<br>
 > That gives us two separate things to tune. I'd try shortening the wait while keeping the same tension rules. The risk is losing the quiet moments between catches. When you picture a good fishing trip, how much of it is about that downtime?
 
+## When the design and code disagree
+
+Ask “Where does the game differ from what we designed?” The agent checks the relevant rules against the path a player can actually take. Here’s an example of the kind of finding it should bring back.
+
+> The design says a better rod shortens the wait for a bite. In the prototype, the upgrade also doubles the tension limit. That lets players reel in the first fish without ever easing off. Was removing that challenge intentional?
+
+The agent points to the design notes and code behind the finding and tells you what still needs a playtest. You decide which behavior to keep.
+
 ## Install
 
 With the skills CLI, run this from your project.

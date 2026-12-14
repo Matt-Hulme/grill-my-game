@@ -1,6 +1,6 @@
 ---
 name: grill-my-game
-description: Run a game design interview when a creator wants to be grilled on a game idea, find gaps in an existing project, or work through a mechanic, loop, upgrade system or other design decision. Inspect available evidence and maintain a concise design record.
+description: Run a game design interview when a creator wants to be grilled on a game idea, compare intended design with actual game behavior, find gaps in an existing project, or work through a mechanic, loop, upgrade system or other design decision. Inspect available evidence and maintain a concise design record.
 ---
 
 # Grill My Game
@@ -35,6 +35,16 @@ Start a short design record from what you know. Keep these distinctions visible 
 Use the project's existing design document, following its conventions. If none exists, suggest `docs/game-design.md`. If the creator already authorized documentation, maintain it there. Otherwise keep the record in chat and offer to save it at the first decision or natural pause, naming the destination and summarizing the edit. Once accepted, keep it current without asking after every answer. Respect chat-only requests. With no writable project, provide portable Markdown.
 
 Preserve unrelated edits. Link to details that already have a home. Keep the current decisions easy to find and mark superseded rules clearly. The interview itself leaves game code untouched.
+
+## Surface design and code discrepancies
+
+When both intent and implementation are available, compare them within the chosen focus before suggesting changes. Look both ways. Does the game deliver the promised rule? Does it impose an extra condition or consequence the creator may be unaware of?
+
+Compare the same mode, milestone and version. Check whether a note was superseded or a feature deliberately deferred. Silence in the docs alone leaves intent unknown. Distinguish what a code path implies from what someone observed in a running build.
+
+Lead with the discrepancy that changes the player’s experience most. State the intended rule, what the evidence shows instead, and the consequence in one concrete moment. Cite both sources where possible. If evidence is incomplete, identify the missing check. If intent is unclear, ask which behavior the creator wants. If intent is settled, record the implementation gap without asking them to decide again.
+
+Keep unresolved discrepancies in the record and mention material ones at handoff. Never rewrite intent to match the code by default. A design decision can settle what should happen while the implementation still needs fixing and verification.
 
 ## Find the next question
 
