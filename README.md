@@ -2,17 +2,43 @@
 
 A game design interview for Claude Code and Codex. Bring a rough idea, a half-built game, or one decision you're stuck on. The agent reads what you have, challenges the design one question at a time, and keeps your decisions in a living design document.
 
-> **You**<br>
-> I'm making a fishing game. I want better rods to feel powerful, but catching fish gets boring after the first upgrade.
+## Two ways to start
+
+Say “Grill my game” to open the menu. If you already have a question, ask it directly.
+
+### Grill My Game · Start
+
+**1. Scan** - See what’s open across your game.
+
+**2. Drill** - Explore a specific topic.
+
+👉 **My pick: Scan.** It helps us choose what to tackle first.
+
+Where do you want to start?
+
+## How the conversation works
+
+**Scan** walks through what a player does and suggests up to three areas to explore. In a fishing game, a full boat might leave the player with no reason to keep fishing. Pick that topic and **Drill** follows the decision one question at a time.
+
+> **You** - I want players to be tempted by one last cast.
 >
-> **Grill My Game**<br>
-> Walk me through reeling in the same fish with both rods. Which part do you still want the player to have to get right?
+> **Grill My Game** - Would you use a fish you’ve already caught as bait for a sea monster?
 >
-> **You**<br>
-> Keeping tension on the line. I just want less time spent waiting for a bite.
->
-> **Grill My Game**<br>
-> That gives us two separate things to tune. I'd try shortening the wait while keeping the same tension rules. The risk is losing the quiet moments between catches. When you picture a good fishing trip, how much of it is about that downtime?
+> **You** - I’d just use a tiny minnow.
+
+### Grill My Game · Drill
+
+**Risk** · Question 2 · Edge cases
+
+Then you’re barely risking anything. What if the monster only bites for your most valuable fish?
+
+👉 **My pick: Yes.** The better the catch, the harder it is to risk it.
+
+*Reply with Back to Scan · Menu · Previous · Skip · Done*
+
+If you accept that rule, you can go deeper on the odds of a bite or switch to Cargo. How does the player know which fish they’re about to lose?
+
+Say **Back to Scan** to see what changed and what's still open. **Menu** takes you back to the start with an option to resume your unfinished topic. **Previous** revisits an answer, **Skip** leaves a question for later and **Done** ends the interview. You can use your own words throughout.
 
 ## When the design and code disagree
 
@@ -40,7 +66,7 @@ In Claude Code, try `/grill-my-game`. In Codex, try `$grill-my-game`. Add whatev
 - “Read the prototype. Everyone picks the same upgrade. Help me work out why.”
 - “We're polishing the last level. Players miss the exit even after the tutorial. Grill me on that.”
 
-The interview starts with your phase, what exists, and what feels weakest. It skips anything you've already answered. If you're unsure where to start, it recommends a gap based on what it finds.
+After you choose a mode, the interview asks only for missing context, such as your phase or what the agent can inspect.
 
 ## What you leave with
 
