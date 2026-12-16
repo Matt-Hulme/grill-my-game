@@ -43,19 +43,32 @@ Where should I save your design decisions as we go?
 
 **1. Use my docs** - Update the relevant sections in `docs/GDD.md` using your structure.
 
-**2. Use Grill My Game’s format** - Organize new notes in `docs/GDD.md` around how the game plays, decisions and open questions.
+**2. Use a simple template** - Add headings for gameplay, decisions and open questions in `docs/GDD.md` as needed.
 
 **3. Chat only** - I won’t write any files. I may ask some questions again next time.
 
 👉 **My pick: Use my docs.** You already have a place for these decisions.
 
-Use the actual project paths. With split docs, both options use each rule’s existing page. Identify the sections to update. Preserve the rest. Never silently migrate, replace or duplicate a GDD. Show an outline only on request.
+Use the actual project paths. With split docs, both options use each rule’s existing page. Identify the sections to update. Preserve the rest. Never silently migrate, replace or duplicate a GDD. If the existing headings already serve the same purpose, offer only Use my docs and Chat only. Renumber the choices.
 
-In a writable project without design docs, offer just **1. Start a design doc** at `docs/game-design.md` using Grill My Game’s one-page format and **2. Chat only**. Recommend the first. If the path already serves another purpose, propose a free path before writing.
+In a writable project without design docs, offer just **1. Start a design doc** at `docs/game-design.md` using the simple template and **2. Chat only**. Recommend the first. If the path already serves another purpose, propose a free path before writing.
+
+Add *Show layout* to the usual reply line on the save question. Keep the folder preview out of the question itself.
 
 Wait for one choice. A plain “yes” to saving with multiple possible destinations needs clarification. Accept “no” as chat only. If they continue discussing design without choosing, keep it in chat. Resume the requested Scan or Drill without repeating setup on topic changes. A change of preference governs subsequent writes. Permission covers the chosen destinations for this interview unless the creator explicitly grants ongoing permission. On return, use the docs to recover the topic and open question. Ask again about writing if permission is unclear. File existence alone never grants edit permission.
 
 If there is no project or writing is unavailable, explain the chat-only limitation once and proceed. Honor explicit read-only requests immediately. Keep all saved information in the chosen project documentation. Never create separate memory, preference or interview state files, change Git settings or commit the creator's notes.
+
+### Show layout
+
+Accept “Show layout”, “Show structure” or a plain question about where things will go. Preview only. Preserve the pending question and its numbering. A preview never grants permission to write or changes the selected option.
+
+Show a short nested Markdown list rooted at the project. Mark each relevant folder and file as existing or new. Name the sections that would change. Use the actual project paths and show only what this choice needs now. This example assumes the docs folder exists and has no design notes.
+
+- `docs/` (existing)
+  - `game-design.md` (new) - Gameplay, decisions and open questions.
+
+If both choices use the same files, show the paths once and explain which headings each would use. For example, **Use my docs** could update *Fishing → Bait*, while **Use a simple template** could add *Open questions* under *Bait*. If asked about future growth, label any possible splits as optional. Return to the same choice without restarting setup.
 
 ## Discovery
 

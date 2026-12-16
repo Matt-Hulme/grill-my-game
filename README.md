@@ -71,8 +71,10 @@ After you choose a mode, the agent checks for existing design notes and asks whe
 ## What you leave with
 
 - **Use my docs** keeps your current structure and updates the relevant sections.
-- **Use Grill My Game’s format** starts with one page at `docs/game-design.md` for a new project. If you already have a GDD, the agent can use that format inside it.
+- **Use a simple template** adds headings for gameplay, decisions and open questions where needed.
 - **Chat only** leaves your files untouched. You get copyable Markdown and may hear some questions again next time.
+
+If you have no design docs yet, **Start a design doc** offers one page at `docs/game-design.md`. Say **Show layout** to preview which folders, files and headings would change before you decide.
 
 When you choose to save, the agent writes and checks each confirmed decision before moving on. You can close the conversation without saying Done. The game docs are the only saved record the skill creates. It never commits them for you.
 
