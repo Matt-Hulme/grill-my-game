@@ -68,23 +68,33 @@ In Claude Code, try `/grill-my-game`. In Codex, try `$grill-my-game`. Add whatev
 - “Read the prototype. Everyone picks the same upgrade. Help me work out why.”
 - “We're polishing the last level. Players miss the exit even after the tutorial. Grill me on that.”
 
-After you choose a mode, the agent checks for existing design notes and asks where to save ideas and decisions unless you’ve already told it.
+Choose Scan or Drill first. If you ask about a specific topic, you can skip the menu. Before the interview begins, the agent checks for existing docs and asks how to save if you haven’t already decided.
 
 ## What you leave with
 
-- **Use my docs** keeps your current structure and updates the relevant sections.
-- **Use a simple template** adds headings for gameplay, decisions and open questions where needed.
+- **Use my existing docs** keeps your current structure and filenames. This option appears when you already have design notes.
+- **Single-page GDD** keeps everything in one file. For a new project, that’s `docs/GDD.md`. The agent won’t suggest splitting it.
+- **Structured GDD** starts with the same overview and adds linked pages as needed. The agent asks before moving existing content.
 - **Chat only** leaves your files untouched. You get copyable Markdown and may hear some questions again next time.
 
-If you have no design docs yet, **Start a design doc** offers one page at `docs/game-design.md`. You’ll see the proposed paths before you decide. Ask “Which sections would change?” for a closer look.
+A structured project might eventually look like this:
 
-With saving enabled, the agent saves and verifies each confirmed decision, correction or deferral before the next question. You can close the conversation without saying Done. Ideas you suggest or build on are saved just as quickly under **Ideas to explore** in the relevant section. You can say “leave that one out.”
+```text
+docs/
+├── GDD.md
+├── systems/
+│   ├── combat.md
+│   └── progression.md
+└── decision-history.md
+```
+
+Change your mind anytime. Say “Keep everything on one page”, “Split out crafting” or “Stop saving”. You’ll pick up at the same question. A short Markdown comment in the GDD remembers an explicit format choice across interviews. If permission is unclear next time, the agent asks whether to keep saving to that destination. Chat only leaves no saved preference.
+
+With saving enabled, the agent saves and verifies each confirmed decision, correction or deferral before the next question. You can close the conversation without saying Done. Ideas you suggest or build on are saved just as quickly in the relevant section, with your uncertainty preserved. You can say “leave that one out.”
 
 For example, “Maybe storms could push the boat off course” stays tentative. Scan won’t flag missing storms as a bug unless you decide they belong in the game.
 
 Updates stop when you leave the interview, including when you switch to coding in the same chat. The skill never commits your notes.
-
-Start with one file. If a topic gets hard to navigate, the agent can suggest moving it to a page like `docs/systems/fishing.md`. It asks before splitting anything and keeps the overview linked to the details.
 
 The document grows as you settle the player experience, core loop, mechanics, progression and scope. Here’s how the fishing conversation could update one section.
 

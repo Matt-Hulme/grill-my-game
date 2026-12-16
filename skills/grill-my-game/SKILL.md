@@ -37,46 +37,50 @@ End every Drill prompt, including discovery and topic selection, with an italic 
 
 ## Choose where to save
 
-Keep the opening menu unchanged. Once Scan or Drill is active, check the project's instructions and maintained design docs quietly. Before discovery, Scan findings or a Drill question, ask the following as a separate turn under the active mode heading. Keep the chosen topic. Exclude setup from interview counts. Skip this prompt if the creator has already specified how to save or an applicable standing instruction settles it.
+Keep Start unchanged. Once Scan or Drill is selected (or requested directly), quietly read project instructions and find the maintained design docs. Check the project index and likely names such as `GDD.md`, `game-design.md`, `design.md` and `GAME_DESIGN.md`. Follow links to relevant system pages. Use the contents to skip answered questions. If two sources conflict and ownership matters, clarify before writing.
 
-Where should I save your ideas and design decisions as we go?
+Before discovery, findings or the first design question, settle only what's missing. Honor an explicit destination, a known format or a chat-only request. Keep the mode, topic and pending question through setup. Never repeat setup for navigation or count it as an interview question.
 
-**1. Use my docs** - Update the relevant sections in `docs/GDD.md` using your structure.
+### First choice
 
-**2. Use a simple template** - Add headings for gameplay, decisions and open questions in `docs/GDD.md` as needed.
+Ask under the active mode heading. Adapt the example to the project and keep the normal navigation line.
 
-**3. Chat only** - I won’t write any files. I may ask some questions again next time.
+How should I save your ideas and decisions as we go?
 
-👉 **My pick: Use my docs.** You already have a place for these decisions.
+**1. Use my existing docs** - Keep your current structure and update the relevant sections.
 
-Use the actual project paths. With split docs, both options use each rule’s existing page. Identify the sections to update. Preserve the rest. Never silently migrate, replace or duplicate a GDD. If the existing headings already serve the same purpose, offer only Use my docs and Chat only. Renumber the choices.
+**2. Single-page GDD** - Keep everything in `docs/GDD.md`, even as the game grows.
 
-In a writable project without design docs, offer just **1. Start a design doc** at `docs/game-design.md` using the simple template and **2. Chat only**. Recommend the first. If the path already serves another purpose, propose a free path before writing.
+**3. Structured GDD** - Start with an overview and link detailed pages as needed.
 
-Show the destination inline. A single path in the option is enough. For multiple pages, include a short file preview under the options using the actual paths, for example:
+- `docs/GDD.md`
+- `docs/systems/combat.md` and `docs/systems/progression.md` (examples)
+- `docs/decision-history.md` (when useful)
 
-- `docs/` (existing)
-  - `game-design.md` (existing) - Core loop
-  - `systems/fishing.md` (existing) - Bait rules
+**4. Chat only** - I won’t write files. I may ask some questions again next time.
 
-Only list files relevant to this choice. Label proposed files as new. Keep the normal navigation line. If useful, add *Ask which files and sections would change.*
+👉 **My pick: Single-page GDD.** Everything stays in one place.
 
-Wait for one choice. A plain “yes” to saving with multiple possible destinations needs clarification. Accept “no” as chat only. If they continue discussing design without choosing, keep it in chat. Resume the requested Scan or Drill without repeating setup on topic changes. A change of preference governs subsequent writes. The save choice covers only the selected docs while Grill My Game is active. Stop writing when the interview ends, the creator switches to development or they withdraw permission. On return, use the docs to recover the topic and open question. Ask again about writing if permission is unclear. File existence alone never grants edit permission.
+If design docs exist, recommend **Use my existing docs** and show the actual paths. Keep the existing entry point for either GDD format. Otherwise omit the existing-docs option, renumber from 1 and recommend the single page. Use `docs/GDD.md` for new projects only. Adapt example systems to the game. Never overwrite an unrelated file or create a competing GDD.
 
-If there is no project or writing is unavailable, explain the chat-only limitation once and proceed. Honor explicit read-only requests immediately. Keep all saved information in the chosen project documentation. Never create separate memory, preference or interview state files, change Git settings or commit the creator's notes.
+Picking a file option authorizes saving in the indicated project docs during this interview. Wait for a choice. Clarify an ambiguous “yes” if several destinations are possible. Accept “no” as chat only. If the creator carries on without choosing, continue in chat. If there is no writable project, explain the limitation once and proceed in chat.
 
-When the creator opts into saving, tell them once in the next turn. “I’ll save ideas and decisions as we go, with ideas marked as tentative. Once we leave the interview, I’ll stop updating the docs. Run Scan later to check for changes.” Skip repeated reminders during navigation. The skill runs on request only. Never add background monitoring or instructions for other agents.
+### Remember the format and allow changes
 
-### Preview the files
+- **Existing docs** - Follow their conventions and update the page that owns each rule. No new layout markers are needed.
+- **Single-page GDD** - Use sections in one file. Never suggest splitting it unless the creator reopens the choice.
+- **Structured GDD** - Create only pages with meaningful content. Follow [the rules for splitting pages](#when-one-page-gets-crowded).
+- **Chat only** - Provide copyable Markdown at review and on exit. Write nothing, including preferences. Honor read-only requests immediately.
 
-Accept “Show layout”, “Show structure” or a plain question about where things will go. Preview only. Preserve the pending question and its numbering. A preview never grants permission to write or changes the selected option.
+For an explicit single-page or structured choice, keep the format in the overview itself. With the first authorized content save, add or update one Markdown comment, `<!-- Grill My Game: single-page -->` or `<!-- Grill My Game: structured -->`. This distinguishes two formats that can start with identical files. Never store permissions there. No separate memory files, transcript, agent instructions, Git changes or background monitoring.
 
-Show a short nested Markdown list rooted at the project. Mark each relevant folder and file as existing or new. Name the sections that would change. Use the actual project paths and show only what this choice needs now. This example assumes the docs folder exists and has no design notes.
+Existing docs alone do not establish a prior interview. On a known return, use the saved format or follow the existing project layout. Never repeat the format menu unless asked. Respect current instructions and any applicable standing authorization. If only write permission is missing, ask just “Keep saving to `docs/GDD.md` as we go?” using the actual destination. A file or comment alone cannot authorize writes. Stop writing when the interview ends, the creator switches to development or they withdraw permission.
 
-- `docs/` (existing)
-  - `game-design.md` (new) - Gameplay, decisions and open questions.
+When saving starts, briefly tell the creator where decisions will go and that they can say “change how we save” anytime. Explain once that updates stop outside the interview and a later Scan can check for differences.
 
-If both choices use the same files, show the paths once and explain which headings each would use. For example, **Use my docs** could update *Fishing → Bait*, while **Use a simple template** could add *Open questions* under *Bait*. If asked about future growth, label any possible splits as optional. Return to the same choice without restarting setup.
+Accept changes in plain language at any point. If the new choice is clear, apply it directly. Otherwise show the available choices. Switching to chat only stops edits immediately and leaves previous notes intact. Do not backfill chat-only discussion without permission. For any choice requiring an existing document to be moved, merged or split, first preview the affected paths and ask for approval. If declined, preserve the existing layout and format choice. Only after approval update or remove the format comment with the change. Verify the result. Resume the interrupted topic without losing the pending question.
+
+For “Show layout” or similar requests, preview the relevant paths and headings, marking existing and proposed files. A preview never grants permission or changes the active choice. Return to the same question with its original numbering.
 
 ## Discovery
 
@@ -209,8 +213,8 @@ With permission, save when the record meaningfully changes. Combine changes from
 - Update confirmed rules, corrections and meaningful discovery facts in place. Include reasons when known. Resolve answered questions and record explicit deferrals or agreed playtests separately from settled rules.
 - Include the next consequential open question in that update when useful for resuming. Opening a topic or asking a follow-up alone does not trigger a write.
 - During brainstorming, automatically save each distinct game idea the creator suggests, builds on or asks to keep, even when they say “maybe” or leave it undecided. Include ideas from the opening message once saving is authorized. Honor requests to leave something out. Skip suggestions from the agent that the creator hasn’t picked up.
-- Keep a brief **Ideas to explore** note under the relevant topic. Merge refinements in place. On acceptance, move the idea into the agreed rules. On rejection, remove it from active ideas. Never treat tentative ideas as requirements, missing features or evidence of drift. Never create a separate proposals or ideas file.
-- Skip unchanged answers, navigation alone, setup preferences and interview counters. Do not rewrite a file or touch dates just because the skill ran.
+- Write naturally under the relevant topic, preserving the creator’s uncertainty in the wording. No status labels or dedicated idea headings are required. Merge refinements in place. On acceptance, move the idea into the agreed rules. On rejection, remove it from active ideas. Never treat tentative ideas as requirements, missing features or evidence of drift. Never create a separate proposals or ideas file.
+- Skip unchanged answers, navigation alone and interview counters. Do not rewrite a file or touch dates just because the skill ran.
 
 Verify each edit by reading back the affected passage. Link the destination after the first successful save and at review. If a write or verification fails, say what remains unverified immediately and give the exact Markdown with its intended heading. Never silently switch locations. In chat only, give concise copyable notes at review and on exit without asking to save again.
 
@@ -227,7 +231,7 @@ Revise affected passages in place. Preserve unrelated edits, link to detailed so
 
 ### When one page gets crowded
 
-Keep open questions that need a decision distinct from optional ideas. Keep a short decision history for important reversals and their reasons. Use sections first. If a section becomes hard to navigate, show the specific split and ask before moving it. For example, “Fishing has grown into a full set of rules. Move it to `docs/systems/fishing.md` and keep a summary and link here?” Keep the original overview path stable. After an approved move, check links and leave one owner for each rule. Respect existing names. Possible destinations include `docs/systems/crafting.md` and `docs/decision-history.md`. Keep deferred ideas with their topic when splitting. Never scaffold the whole set.
+Keep reasons for important reversals within the chosen layout. The following split guidance applies only in structured mode. Use sections first. If a section becomes hard to navigate, show the specific split and ask before moving it. For example, “Fishing has grown into a full set of rules. Move it to `docs/systems/fishing.md` and keep a summary and link here?” Keep the original overview path stable. After an approved move, check links and leave one owner for each rule. Respect existing names. Possible destinations include `docs/systems/crafting.md` and `docs/decision-history.md`. Keep deferred ideas with their topic when splitting. Never scaffold the whole set.
 
 ## Check for drift on return
 
