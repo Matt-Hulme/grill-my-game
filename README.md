@@ -42,11 +42,13 @@ Say **Back to Scan** to see what changed and what's still open. **Menu** takes y
 
 ## When the design and code disagree
 
-Ask “Where does the game differ from what we designed?” The agent checks the relevant rules against the path a player can actually take. Here’s an example of the kind of finding it should bring back.
+Run **Scan** after a gameplay change, or ask “Where does the game differ from what we designed?” The agent checks the relevant rules against the path a player can actually take. Here’s an example of the kind of finding it should bring back.
 
 > The design says a better rod shortens the wait for a bite. In the prototype, the upgrade also doubles the tension limit. That lets players reel in the first fish without ever easing off. Was removing that challenge intentional?
 
-The agent points to the design notes and code behind the finding and tells you what still needs a playtest. You decide which behavior to keep.
+The agent shows meaningful differences in chat. You can update the design, keep the original rule and flag a bug, or explore another option. If you’ve enabled saving, the relevant section records what was checked and when.
+
+Grill My Game checks for changes when you run it. It doesn’t monitor your project in the background or require other agents to maintain the document.
 
 ## Install
 
@@ -74,9 +76,11 @@ After you choose a mode, the agent checks for existing design notes and asks whe
 - **Use a simple template** adds headings for gameplay, decisions and open questions where needed.
 - **Chat only** leaves your files untouched. You get copyable Markdown and may hear some questions again next time.
 
-If you have no design docs yet, **Start a design doc** offers one page at `docs/game-design.md`. Say **Show layout** to preview which folders, files and headings would change before you decide.
+If you have no design docs yet, **Start a design doc** offers one page at `docs/game-design.md`. You’ll see the proposed paths before you decide. Ask “Which sections would change?” for a closer look.
 
 When you choose to save, the agent writes and checks each confirmed decision before moving on. You can close the conversation without saying Done. The game docs are the only saved record the skill creates. It never commits them for you.
+
+Start with one file. If a topic gets hard to navigate, the agent can suggest moving it to a page like `docs/systems/fishing.md`. It asks before splitting anything and keeps the overview linked to the details.
 
 The document grows as you settle the player experience, core loop, mechanics, progression and scope. Here’s how the fishing conversation could update one section.
 

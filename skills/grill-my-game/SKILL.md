@@ -53,13 +53,21 @@ Use the actual project paths. With split docs, both options use each rule’s ex
 
 In a writable project without design docs, offer just **1. Start a design doc** at `docs/game-design.md` using the simple template and **2. Chat only**. Recommend the first. If the path already serves another purpose, propose a free path before writing.
 
-Add *Show layout* to the usual reply line on the save question. Keep the folder preview out of the question itself.
+Show the destination inline. A single path in the option is enough. For multiple pages, include a short file preview under the options using the actual paths, for example:
+
+- `docs/` (existing)
+  - `game-design.md` (existing) - Core loop
+  - `systems/fishing.md` (existing) - Bait rules
+
+Only list files relevant to this choice. Label proposed files as new. Keep the normal navigation line. If useful, add *Ask which files and sections would change.*
 
 Wait for one choice. A plain “yes” to saving with multiple possible destinations needs clarification. Accept “no” as chat only. If they continue discussing design without choosing, keep it in chat. Resume the requested Scan or Drill without repeating setup on topic changes. A change of preference governs subsequent writes. Permission covers the chosen destinations for this interview unless the creator explicitly grants ongoing permission. On return, use the docs to recover the topic and open question. Ask again about writing if permission is unclear. File existence alone never grants edit permission.
 
 If there is no project or writing is unavailable, explain the chat-only limitation once and proceed. Honor explicit read-only requests immediately. Keep all saved information in the chosen project documentation. Never create separate memory, preference or interview state files, change Git settings or commit the creator's notes.
 
-### Show layout
+When the creator opts into saving, tell them once in the next turn. “I’ll save decisions as we go. Run Grill My Game again after gameplay changes to check for differences.” Skip repeated reminders during navigation. The skill runs on request only. Never add background monitoring or instructions for other agents.
+
+### Preview the files
 
 Accept “Show layout”, “Show structure” or a plain question about where things will go. Preview only. Preserve the pending question and its numbering. A preview never grants permission to write or changes the selected option.
 
@@ -88,7 +96,7 @@ Use the existing design record and the conversation to connect topics through th
 
 Scan is the overview. “Show me the map”, “where are we?” and “back to Scan” all return to Scan. When asked for the whole design, summarize the known areas beyond the shortlist in a sentence or two. Never invent coverage or completion percentages. Drill stays focused on one topic.
 
-On return, show the last agreed change, where the creator left off and how it affects the other areas. Keep remaining questions visible even when part of a topic is settled. Include the current unfinished topic among the choices, with Resume and the pending question in plain language. Mark playtest needs or deferrals where relevant. If there is no pending question, omit Resume.
+On the first Scan of a returning interview, [check for drift](#check-for-drift-on-return) before ranking topics. On return, show the last agreed change, where the creator left off and how it affects the other areas. Keep remaining questions visible even when part of a topic is settled. Include the current unfinished topic among the choices, with Resume and the pending question in plain language. Mark playtest needs or deferrals where relevant. If there is no pending question, omit Resume.
 
 ### Grill My Game · Scan
 
@@ -211,6 +219,18 @@ For a new GDD, start with the game’s name or working title, phase and last mea
 
 Revise affected passages in place. Preserve unrelated edits, link to detailed sources, and remove superseded rules from active guidance. Keep a brief reason for consequential changes where useful. Omit interview transcripts, empty sections and invented details. The interview leaves game code untouched.
 
+### When one page gets crowded
+
+Keep open questions that need a decision distinct from optional ideas. Keep a short decision history for important reversals and their reasons. Use sections first. If a section becomes hard to navigate, show the specific split and ask before moving it. For example, “Fishing has grown into a full set of rules. Move it to `docs/systems/fishing.md` and keep a summary and link here?” Keep the original overview path stable. After an approved move, check links and leave one owner for each rule. Respect existing names. For new pages, examples include `docs/systems/crafting.md`, `docs/decision-history.md` and `docs/ideas.md`. Never scaffold the whole set.
+
+## Check for drift on return
+
+During Scan, compare documented intent with the game within the requested scope. In a direct Drill check just the relevant rules without interrupting the topic. Use the most recent review for that same scope if available. With a valid Git baseline, inspect relevant changes since that revision, including local edits. Treat a diff as a lead and trace the current player path. Without usable history, compare the current sources directly. Without implementation access, say what remains unchecked. A new commit or an old document alone tells you nothing about gameplay drift.
+
+In Scan, flag meaningful differences in chat and offer to explore unresolved ones within the normal choices. In Drill, address the relevant difference directly. Name the rule and its player impact. For example, “The notes say a full boat ends the trip. The code lets you discard a fish and keep casting, so capacity only limits what you bring home.” In Scan ask whether to explore this topic. In Drill, when intent is uncertain, let the creator accept the new behavior, keep the documented rule or explore another option. For known gaps, keep the existing decision and report material changes only. Skip the warning when there’s no meaningful discrepancy. Never claim a full review from a sample.
+
+After a comparison, if saving is authorized, update a short review note in the affected section using the project's conventions. Include date, scope, evidence type and the actual revision or build if known. Flag local edits. When only current files are available, say so. Keep the note distinct from the last design edit. A review records what was checked, even if gaps remain. Leave unrelated review dates alone. A design edit alone never advances a code review.
+
 ## Surface design and code discrepancies
 
 When both intent and implementation are available, compare them within the chosen focus before suggesting changes. Look both ways. Does the game deliver the promised rule? Does it impose an extra condition or consequence the creator may be unaware of?
@@ -223,4 +243,4 @@ Keep unresolved discrepancies in the record and mention material ones in the fin
 
 ## Finish
 
-Stop when asked or when all remaining useful questions require evidence. Deliver the updated GDD even if the interview ends with open questions. Verify saved edits and link the file, or include the Markdown directly if unsaved. Briefly identify what changed, what remains uncertain and the next useful action. Include build scope and a definition of done when requested. On return, use the record and new evidence to inform the opening menu or requested topic.
+Stop when asked or when all remaining useful questions require evidence. Deliver the updated GDD even if the interview ends with open questions. Verify saved edits and link the file, or include the Markdown directly if unsaved. Briefly identify what changed, what remains uncertain and the next useful action. Include build scope and a definition of done when requested. After a verified save, briefly remind the creator in chat to run Grill My Game again after meaningful gameplay changes. Skip the reminder if just given or the creator asked for a terse stop. On return, use the record and new evidence to inform the opening menu or requested topic.
