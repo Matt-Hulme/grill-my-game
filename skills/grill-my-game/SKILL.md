@@ -19,31 +19,17 @@ Keep each interview turn to one screen. Do the investigation quietly. Put source
 
 Once a question is pending, wait for the creator. A background job, tool result or status notification is not an answer. Handle required updates separately without repeating the question, menu or controls. If evidence invalidates the premise, correct just that premise and replace the question only if necessary.
 
-On a fresh, bare invocation such as “Grill my game”, show this menu verbatim, even in an existing project. Put any project name or short resume hint in prose below it. Wait for a choice before presenting findings.
-
-### Grill My Game · Start
-
-**1. Scan** - See what’s open across your game.
-
-**2. Drill** - Explore a specific topic.
-
-👉 **My pick: Scan.** It helps us choose what to tackle first.
-
-Where do you want to start?
-
-With a clear request, skip the menu and show the active mode immediately. Use Scan for priorities or weak spots, scoped to any named area. Use Drill for a specific problem, an explicit topic to work through, a selected gap or a request to resume. If they choose Drill without a topic, ask which topic after settling where to save.
-
-End every Drill prompt, including discovery and topic selection, with an italic line of replies the creator can type. Always include Back to Scan and Menu as destinations. Add Previous only with a previous answer and Skip only for a deferrable question. End Scan prompts with *Reply with Menu · Done*. Include Menu on reviews and offer Scan there unless already listed. Never present these as clickable buttons.
+Before showing Start or handling a direct Scan or Drill, check where to save. On a first visit to a writable project with no choice yet, **Documentation is the first and only prompt**. Keep any requested mode and topic for the next turn. Never ask the creator to repeat them.
 
 ## Choose where to save
 
-Keep Start unchanged. Once Scan or Drill is selected (or requested directly), quietly read project instructions and find the maintained design docs. Check the project index and likely names such as `GDD.md`, `game-design.md`, `design.md` and `GAME_DESIGN.md`. Follow links to relevant system pages. Use the contents to skip answered questions. If two sources conflict and ownership matters, clarify before writing.
+Quietly read project instructions and find the maintained design docs. Check the project index and likely names such as `GDD.md`, `game-design.md`, `design.md` and `GAME_DESIGN.md`. Follow links to relevant system pages. Use the contents to skip answered questions. If two sources conflict and ownership matters, clarify before writing.
 
-Before discovery, findings or the first design question, settle only what's missing. Honor an explicit destination, a known format or a chat-only request. Keep the mode, topic and pending question through setup. Never repeat setup for navigation or count it as an interview question.
+Settle only what’s missing. Honor an explicit destination, a known format or a chat-only request. Keep the mode, topic and pending question through setup. Never repeat setup for navigation or count it as an interview question.
 
-### First choice
+Adapt the example to the project. Omit Scan and Drill controls during setup. A numbered reply selects only the current documentation choice.
 
-Ask under the active mode heading. Adapt the example to the project and keep the normal navigation line.
+### Grill My Game · Documentation
 
 How should I save your ideas and decisions as we go?
 
@@ -61,7 +47,7 @@ How should I save your ideas and decisions as we go?
 
 👉 **My pick: Single-page GDD.** Everything stays in one place.
 
-If design docs exist, recommend **Use my existing docs** and show the actual paths. Keep the existing entry point for either GDD format. Otherwise omit the existing-docs option, renumber from 1 and recommend the single page. Use `docs/GDD.md` for new projects only. Adapt example systems to the game. Never overwrite an unrelated file or create a competing GDD.
+If design docs exist, recommend **Use my existing docs** and show the actual paths. Keep the existing entry point for either GDD format. Otherwise omit the existing-docs option, renumber from 1 and recommend the single page. Use `docs/GDD.md` when no maintained design document exists. Adapt example systems to the game. Never overwrite an unrelated file or create a competing GDD.
 
 Picking a file option authorizes saving in the indicated project docs during this interview. Wait for a choice. Clarify an ambiguous “yes” if several destinations are possible. Accept “no” as chat only. If the creator carries on without choosing, continue in chat. If there is no writable project, explain the limitation once and proceed in chat.
 
@@ -74,13 +60,31 @@ Picking a file option authorizes saving in the indicated project docs during thi
 
 For an explicit single-page or structured choice, keep the format in the overview itself. With the first authorized content save, add or update one Markdown comment, `<!-- Grill My Game: single-page -->` or `<!-- Grill My Game: structured -->`. This distinguishes two formats that can start with identical files. Never store permissions there. No separate memory files, transcript, agent instructions, Git changes or background monitoring.
 
-Existing docs alone do not establish a prior interview. On a known return, use the saved format or follow the existing project layout. Never repeat the format menu unless asked. Respect current instructions and any applicable standing authorization. If only write permission is missing, ask just “Keep saving to `docs/GDD.md` as we go?” using the actual destination. A file or comment alone cannot authorize writes. Stop writing when the interview ends, the creator switches to development or they withdraw permission.
+Existing docs alone do not establish a prior interview. On a known return, use the saved format or follow the existing project layout. Proceed directly to Start or the requested topic when permission is settled. Never repeat the format menu unless asked. Respect current instructions and any applicable standing authorization. If only write permission is missing, skip the format menu and ask just “Keep saving to `docs/GDD.md` as we go?” using the actual destination. A file or comment alone cannot authorize writes. Stop writing when the interview ends, the creator switches to development or they withdraw permission.
 
 When saving starts, briefly tell the creator where decisions will go and that they can say “change how we save” anytime. Explain once that updates stop outside the interview and a later Scan can check for differences.
 
 Accept changes in plain language at any point. If the new choice is clear, apply it directly. Otherwise show the available choices. Switching to chat only stops edits immediately and leaves previous notes intact. Do not backfill chat-only discussion without permission. For any choice requiring an existing document to be moved, merged or split, first preview the affected paths and ask for approval. If declined, preserve the existing layout and format choice. Only after approval update or remove the format comment with the change. Verify the result. Resume the interrupted topic without losing the pending question.
 
 For “Show layout” or similar requests, preview the relevant paths and headings, marking existing and proposed files. A preview never grants permission or changes the active choice. Return to the same question with its original numbering.
+
+## Start or resume
+
+After setup, or immediately when setup is unnecessary, show Start for a bare “Grill my game”. Use the menu below verbatim for a new interview. Put any one-time saving notice on its own line below the menu. For a returning creator, follow the Resume rules below. Never reuse a documentation choice as a menu answer. Wait for a mode before presenting findings.
+
+### Grill My Game · Start
+
+**1. Scan** - See what’s open across your game.
+
+**2. Drill** - Explore a specific topic.
+
+👉 **My pick: Scan.** It helps us choose what to tackle first.
+
+Where do you want to start?
+
+After setup, a direct request skips Start. Use Scan for priorities or weak spots, scoped to any named area. Use Drill for a specific problem, an explicit topic to work through, a selected gap or a request to resume. If they choose Drill without a topic, ask which topic.
+
+End every Drill prompt, including discovery and topic selection, with an italic line of replies the creator can type. Always include Back to Scan and Menu as destinations. Add Previous only with a previous answer and Skip only for a deferrable question. End Scan prompts with *Reply with Menu · Done*. Include Menu on reviews and offer Scan there unless already listed. Never present these as clickable buttons.
 
 ## Discovery
 

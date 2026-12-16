@@ -4,7 +4,9 @@ A game design interview for Claude Code and Codex. Bring a rough idea, a half-bu
 
 ## Two ways to start
 
-Say “Grill my game” to open the menu. If you already have a question, ask it directly.
+Say “Grill my game” or ask about a specific topic. On your first visit, the agent checks for existing docs and asks [how to save your ideas and decisions](#what-you-leave-with) before showing the menu. If you asked about a topic, it goes straight to that topic after setup.
+
+On return, it reads your notes and skips questions you’ve already answered. You can change how it saves at any time.
 
 ### Grill My Game · Start
 
@@ -67,8 +69,6 @@ In Claude Code, try `/grill-my-game`. In Codex, try `$grill-my-game`. Add whatev
 - “I have a concept for a game about running a night train. Help me figure out what the player actually does.”
 - “Read the prototype. Everyone picks the same upgrade. Help me work out why.”
 - “We're polishing the last level. Players miss the exit even after the tutorial. Grill me on that.”
-
-Choose Scan or Drill first. If you ask about a specific topic, you can skip the menu. Before the interview begins, the agent checks for existing docs and asks how to save if you haven’t already decided.
 
 ## What you leave with
 
