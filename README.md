@@ -46,7 +46,7 @@ Run **Scan** after a gameplay change, or ask “Where does the game differ from 
 
 > The design says a better rod shortens the wait for a bite. In the prototype, the upgrade also doubles the tension limit. That lets players reel in the first fish without ever easing off. Was removing that challenge intentional?
 
-The agent shows meaningful differences in chat. You can update the design, keep the original rule and flag a bug, or explore another option. If you’ve enabled saving, the relevant section records what was checked and when.
+The agent shows meaningful differences in chat. You can update the design, keep the original rule and flag a bug, or explore another option. With saving enabled, the agent records new or resolved gaps and what it checked. An unchanged Scan leaves the files alone.
 
 Grill My Game checks for changes when you run it. It doesn’t monitor your project in the background or require other agents to maintain the document.
 
@@ -78,7 +78,9 @@ After you choose a mode, the agent checks for existing design notes and asks whe
 
 If you have no design docs yet, **Start a design doc** offers one page at `docs/game-design.md`. You’ll see the proposed paths before you decide. Ask “Which sections would change?” for a closer look.
 
-When you choose to save, the agent writes and checks each confirmed decision before moving on. You can close the conversation without saying Done. The game docs are the only saved record the skill creates. It never commits them for you.
+With saving enabled, the agent saves and verifies each confirmed decision, correction or deferral before the next question. You can close the conversation without saying Done. Brainstorming stays in chat unless you ask to keep an idea, in which case it goes under the relevant topic in the design doc.
+
+Updates stop when you leave the interview, including when you switch to coding in the same chat. The skill never commits your notes.
 
 Start with one file. If a topic gets hard to navigate, the agent can suggest moving it to a page like `docs/systems/fishing.md`. It asks before splitting anything and keeps the overview linked to the details.
 

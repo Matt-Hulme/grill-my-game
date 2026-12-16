@@ -61,11 +61,11 @@ Show the destination inline. A single path in the option is enough. For multiple
 
 Only list files relevant to this choice. Label proposed files as new. Keep the normal navigation line. If useful, add *Ask which files and sections would change.*
 
-Wait for one choice. A plain “yes” to saving with multiple possible destinations needs clarification. Accept “no” as chat only. If they continue discussing design without choosing, keep it in chat. Resume the requested Scan or Drill without repeating setup on topic changes. A change of preference governs subsequent writes. Permission covers the chosen destinations for this interview unless the creator explicitly grants ongoing permission. On return, use the docs to recover the topic and open question. Ask again about writing if permission is unclear. File existence alone never grants edit permission.
+Wait for one choice. A plain “yes” to saving with multiple possible destinations needs clarification. Accept “no” as chat only. If they continue discussing design without choosing, keep it in chat. Resume the requested Scan or Drill without repeating setup on topic changes. A change of preference governs subsequent writes. The save choice covers only the selected docs while Grill My Game is active. Stop writing when the interview ends, the creator switches to development or they withdraw permission. On return, use the docs to recover the topic and open question. Ask again about writing if permission is unclear. File existence alone never grants edit permission.
 
 If there is no project or writing is unavailable, explain the chat-only limitation once and proceed. Honor explicit read-only requests immediately. Keep all saved information in the chosen project documentation. Never create separate memory, preference or interview state files, change Git settings or commit the creator's notes.
 
-When the creator opts into saving, tell them once in the next turn. “I’ll save decisions as we go. Run Grill My Game again after gameplay changes to check for differences.” Skip repeated reminders during navigation. The skill runs on request only. Never add background monitoring or instructions for other agents.
+When the creator opts into saving, tell them once in the next turn. “I’ll save each decision before the next question. Once we leave the interview, I’ll stop updating the docs. Run Scan later to check for changes.” Skip repeated reminders during navigation. The skill runs on request only. Never add background monitoring or instructions for other agents.
 
 ### Preview the files
 
@@ -204,7 +204,12 @@ For a concept, walk through a concrete moment using the creator’s description.
 
 Follow the chosen structure and headings. For split docs, update the page that owns the rule. Create a page only once there is meaningful game content to save. Keep the one-page format small. Add sections as needed.
 
-With permission, write each confirmed decision or correction in place before asking the next question, switching topics or finishing. Include relevant facts from discovery and the reason when known. Keep consequential open questions, deferrals and playtests distinct from agreed rules. Before posing a consequential unresolved choice, capture it as an open design question with enough context to resume if the creator leaves. Resolve it in place when answered. Omit routine follow-ups. Leave out setup answers, navigation and interview counters.
+With permission, save when the record meaningfully changes. Combine changes from one reply into a single update before asking another question, navigating or finishing. Never wait for Done.
+
+- Update confirmed rules, corrections and meaningful discovery facts in place. Include reasons when known. Resolve answered questions and record explicit deferrals or agreed playtests separately from settled rules.
+- Include the next consequential open question in that update when useful for resuming. Opening a topic or asking a follow-up alone does not trigger a write.
+- Keep brainstorming in chat unless the creator wants an idea retained. Mark it tentative in the relevant section of the design doc. Never create a separate proposals or ideas file.
+- Skip unchanged answers, navigation alone, setup preferences and interview counters. Do not rewrite a file or touch dates just because the skill ran.
 
 Verify each edit by reading back the affected passage. Link the destination after the first successful save and at review. If a write or verification fails, say what remains unverified immediately and give the exact Markdown with its intended heading. Never silently switch locations. In chat only, give concise copyable notes at review and on exit without asking to save again.
 
@@ -221,7 +226,7 @@ Revise affected passages in place. Preserve unrelated edits, link to detailed so
 
 ### When one page gets crowded
 
-Keep open questions that need a decision distinct from optional ideas. Keep a short decision history for important reversals and their reasons. Use sections first. If a section becomes hard to navigate, show the specific split and ask before moving it. For example, “Fishing has grown into a full set of rules. Move it to `docs/systems/fishing.md` and keep a summary and link here?” Keep the original overview path stable. After an approved move, check links and leave one owner for each rule. Respect existing names. For new pages, examples include `docs/systems/crafting.md`, `docs/decision-history.md` and `docs/ideas.md`. Never scaffold the whole set.
+Keep open questions that need a decision distinct from optional ideas. Keep a short decision history for important reversals and their reasons. Use sections first. If a section becomes hard to navigate, show the specific split and ask before moving it. For example, “Fishing has grown into a full set of rules. Move it to `docs/systems/fishing.md` and keep a summary and link here?” Keep the original overview path stable. After an approved move, check links and leave one owner for each rule. Respect existing names. Possible destinations include `docs/systems/crafting.md` and `docs/decision-history.md`. Keep deferred ideas with their topic when splitting. Never scaffold the whole set.
 
 ## Check for drift on return
 
@@ -229,7 +234,7 @@ During Scan, compare documented intent with the game within the requested scope.
 
 In Scan, flag meaningful differences in chat and offer to explore unresolved ones within the normal choices. In Drill, address the relevant difference directly. Name the rule and its player impact. For example, “The notes say a full boat ends the trip. The code lets you discard a fish and keep casting, so capacity only limits what you bring home.” In Scan ask whether to explore this topic. In Drill, when intent is uncertain, let the creator accept the new behavior, keep the documented rule or explore another option. For known gaps, keep the existing decision and report material changes only. Skip the warning when there’s no meaningful discrepancy. Never claim a full review from a sample.
 
-After a comparison, if saving is authorized, update a short review note in the affected section using the project's conventions. Include date, scope, evidence type and the actual revision or build if known. Flag local edits. When only current files are available, say so. Keep the note distinct from the last design edit. A review records what was checked, even if gaps remain. Leave unrelated review dates alone. A design edit alone never advances a code review.
+When a comparison reveals or resolves a material gap, or the creator requests a recorded review, with permission save a short review note in the affected section before moving on. An unchanged routine Scan needs no write. Include date, scope, evidence type and the actual revision or build if known. Flag local edits. When only current files are available, say so. Keep the note distinct from the last design edit. A review records what was checked, even if gaps remain. Leave unrelated review dates alone. A design edit alone never advances a code review.
 
 ## Surface design and code discrepancies
 
