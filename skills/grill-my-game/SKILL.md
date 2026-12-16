@@ -31,9 +31,31 @@ On a fresh, bare invocation such as “Grill my game”, show this menu verbatim
 
 Where do you want to start?
 
-With a clear request, skip the menu and show the active mode immediately. Use Scan for priorities or weak spots, scoped to any named area. Use Drill for a specific problem, an explicit topic to work through, a selected gap or a request to resume. If they choose Drill without a topic, ask which topic.
+With a clear request, skip the menu and show the active mode immediately. Use Scan for priorities or weak spots, scoped to any named area. Use Drill for a specific problem, an explicit topic to work through, a selected gap or a request to resume. If they choose Drill without a topic, ask which topic after settling where to save.
 
 End every Drill prompt, including discovery and topic selection, with an italic line of replies the creator can type. Always include Back to Scan and Menu as destinations. Add Previous only with a previous answer and Skip only for a deferrable question. End Scan prompts with *Reply with Menu · Done*. Include Menu on reviews and offer Scan there unless already listed. Never present these as clickable buttons.
+
+## Choose where to save
+
+Keep the opening menu unchanged. Once Scan or Drill is active, check the project's instructions and maintained design docs quietly. Before discovery, Scan findings or a Drill question, ask the following as a separate turn under the active mode heading. Keep the chosen topic. Exclude setup from interview counts. Skip this prompt if the creator has already specified how to save or an applicable standing instruction settles it.
+
+Where should I save your design decisions as we go?
+
+**1. Use my docs** - Update the relevant sections in `docs/GDD.md` using your structure.
+
+**2. Use Grill My Game’s format** - Organize new notes in `docs/GDD.md` around how the game plays, decisions and open questions.
+
+**3. Chat only** - I won’t write any files. I may ask some questions again next time.
+
+👉 **My pick: Use my docs.** You already have a place for these decisions.
+
+Use the actual project paths. With split docs, both options use each rule’s existing page. Identify the sections to update. Preserve the rest. Never silently migrate, replace or duplicate a GDD. Show an outline only on request.
+
+In a writable project without design docs, offer just **1. Start a design doc** at `docs/game-design.md` using Grill My Game’s one-page format and **2. Chat only**. Recommend the first. If the path already serves another purpose, propose a free path before writing.
+
+Wait for one choice. A plain “yes” to saving with multiple possible destinations needs clarification. Accept “no” as chat only. If they continue discussing design without choosing, keep it in chat. Resume the requested Scan or Drill without repeating setup on topic changes. A change of preference governs subsequent writes. Permission covers the chosen destinations for this interview unless the creator explicitly grants ongoing permission. On return, use the docs to recover the topic and open question. Ask again about writing if permission is unclear. File existence alone never grants edit permission.
+
+If there is no project or writing is unavailable, explain the chat-only limitation once and proceed. Honor explicit read-only requests immediately. Keep all saved information in the chosen project documentation. Never create separate memory, preference or interview state files, change Git settings or commit the creator's notes.
 
 ## Discovery
 
@@ -45,7 +67,7 @@ Use the active mode heading and a line like **Discovery** · Question 1 of 3 · 
 
 Use phase to judge the cost of changing course. A late change needs a stronger reason. Any topic can come up at any phase.
 
-Before presenting findings or a design question, investigate and start the record as described below.
+Investigate before presenting findings or a design question. In chat-only mode, every instruction to record or update means drafting in chat.
 
 ## Scan - show how the design fits together
 
@@ -127,7 +149,7 @@ For a meaningful choice among alternatives, include two to four short numbered o
 
 Interpret controls only when used as navigation. Accept plain language such as “back to the menu” and “back to Scan” from any mode. The named destination takes precedence over Back. A topic switch never marks an unanswered branch as settled. Keep controls out of the GDD. If the creator also gives an explicit answer, record it before navigating. Navigation alone never answers, skips or closes a question.
 
-- **menu** or **start menu** - Show the Start menu immediately. Preserve accepted choices and unfinished topics. For an open topic add a numbered **Resume** choice naming the topic with a short reminder before the recommendation. Resume returns to the pending question with its original number, or the next unanswered decision if the last one was answered. If several topics are open, offer the most recent and let Scan reach the others. Renumber from 1 with no duplicates. Never restart discovery just because the creator returned. Apply the verbatim opening only on a fresh start.
+- **menu** or **start menu** - Show the Start menu immediately. Preserve accepted choices and unfinished topics. For an open topic add a numbered **Resume** choice naming the topic with a short reminder before the recommendation. Within this conversation, Resume returns to the pending question with its original number, or the next unanswered decision if the last one was answered. If several topics are open, offer the most recent and let Scan reach the others. Renumber from 1 with no duplicates. Never restart discovery just because the creator returned. Apply the verbatim opening only on a fresh start.
 - **previous** or **back** alone - Revisit the previous question in this topic with its answer. Keep it in force until revised. While revisiting a settled answer, show Keep instead of Skip. “Keep” or “skip” here returns to the interrupted question unchanged, with no new deferral. Reuse its number and recalculate affected branches and counts after a change.
 - **skip** - Defer the current unanswered question and park dependent branches. Only the explicitly skipped decision counts as deferred. Move to the next independent decision or review. Never infer acceptance.
 - **scan**, **back to scan**, **map** or **zoom out** - Leave the pending question open. Reassess gaps using the updated record. Keep the last decision as context, drop fully resolved gaps from the choices, add newly exposed ones and flag deferred ones if still relevant. Rebuild the numbered choices. **drill** plus a topic jumps directly there.
@@ -159,9 +181,11 @@ For a concept, walk through a concrete moment using the creator’s description.
 
 ## Maintain the game design document
 
-Start the document after discovery and refine it as decisions land. Reuse the project’s existing GDD and headings. If the project splits design across files, update the relevant section and link it from the overview. For a new document, use `docs/game-design.md` in the game project unless the creator specifies another location.
+Follow the chosen structure and headings. For split docs, update the page that owns the rule. Create a page only once there is meaningful game content to save. Keep the one-page format small. Add sections as needed.
 
-When documentation edits are authorized, save as you go. Otherwise offer once at the first decision or natural pause, naming the file and proposed change. For chat-only sessions, unavailable write access or no project, deliver the document as copyable Markdown. For an existing long GDD, provide a replacement section with its destination heading.
+With permission, write each confirmed decision or correction in place before asking the next question, switching topics or finishing. Include relevant facts from discovery and the reason when known. Keep consequential open questions, deferrals and playtests distinct from agreed rules. Before posing a consequential unresolved choice, capture it as an open design question with enough context to resume if the creator leaves. Resolve it in place when answered. Omit routine follow-ups. Leave out setup answers, navigation and interview counters.
+
+Verify each edit by reading back the affected passage. Link the destination after the first successful save and at review. If a write or verification fails, say what remains unverified immediately and give the exact Markdown with its intended heading. Never silently switch locations. In chat only, give concise copyable notes at review and on exit without asking to save again.
 
 For a new GDD, start with the game’s name or working title, phase and last meaningful update date. Use only the sections the evidence supports. Grow them as the game develops.
 

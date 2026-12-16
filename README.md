@@ -1,6 +1,6 @@
 # Grill My Game
 
-A game design interview for Claude Code and Codex. Bring a rough idea, a half-built game, or one decision you're stuck on. The agent reads what you have, challenges the design one question at a time, and keeps your decisions in a living design document.
+A game design interview for Claude Code and Codex. Bring a rough idea, a half-built game, or one decision you're stuck on. The agent reads what you have, challenges the design one question at a time, and can save decisions in your project as you go.
 
 ## Two ways to start
 
@@ -66,11 +66,15 @@ In Claude Code, try `/grill-my-game`. In Codex, try `$grill-my-game`. Add whatev
 - “Read the prototype. Everyone picks the same upgrade. Help me work out why.”
 - “We're polishing the last level. Players miss the exit even after the tutorial. Grill me on that.”
 
-After you choose a mode, the interview asks only for missing context, such as your phase or what the agent can inspect.
+After you choose a mode, the agent checks for existing design notes and asks where to save decisions unless you’ve already told it.
 
 ## What you leave with
 
-Each interview produces an updated **game design document**. With your go-ahead, the agent edits your existing document or creates `docs/game-design.md`. In chat-only mode you get Markdown you can save yourself.
+- **Use my docs** keeps your current structure and updates the relevant sections.
+- **Use Grill My Game’s format** starts with one page at `docs/game-design.md` for a new project. If you already have a GDD, the agent can use that format inside it.
+- **Chat only** leaves your files untouched. You get copyable Markdown and may hear some questions again next time.
+
+When you choose to save, the agent writes and checks each confirmed decision before moving on. You can close the conversation without saying Done. The game docs are the only saved record the skill creates. It never commits them for you.
 
 The document grows as you settle the player experience, core loop, mechanics, progression and scope. Here’s how the fishing conversation could update one section.
 
