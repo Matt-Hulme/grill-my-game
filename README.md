@@ -68,7 +68,7 @@ In Claude Code, try `/grill-my-game`. In Codex, try `$grill-my-game`. Add whatev
 - “Read the prototype. Everyone picks the same upgrade. Help me work out why.”
 - “We're polishing the last level. Players miss the exit even after the tutorial. Grill me on that.”
 
-After you choose a mode, the agent checks for existing design notes and asks where to save decisions unless you’ve already told it.
+After you choose a mode, the agent checks for existing design notes and asks where to save ideas and decisions unless you’ve already told it.
 
 ## What you leave with
 
@@ -78,7 +78,9 @@ After you choose a mode, the agent checks for existing design notes and asks whe
 
 If you have no design docs yet, **Start a design doc** offers one page at `docs/game-design.md`. You’ll see the proposed paths before you decide. Ask “Which sections would change?” for a closer look.
 
-With saving enabled, the agent saves and verifies each confirmed decision, correction or deferral before the next question. You can close the conversation without saying Done. Brainstorming stays in chat unless you ask to keep an idea, in which case it goes under the relevant topic in the design doc.
+With saving enabled, the agent saves and verifies each confirmed decision, correction or deferral before the next question. You can close the conversation without saying Done. Ideas you suggest or build on are saved just as quickly under **Ideas to explore** in the relevant section. You can say “leave that one out.”
+
+For example, “Maybe storms could push the boat off course” stays tentative. Scan won’t flag missing storms as a bug unless you decide they belong in the game.
 
 Updates stop when you leave the interview, including when you switch to coding in the same chat. The skill never commits your notes.
 

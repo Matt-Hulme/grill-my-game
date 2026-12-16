@@ -39,7 +39,7 @@ End every Drill prompt, including discovery and topic selection, with an italic 
 
 Keep the opening menu unchanged. Once Scan or Drill is active, check the project's instructions and maintained design docs quietly. Before discovery, Scan findings or a Drill question, ask the following as a separate turn under the active mode heading. Keep the chosen topic. Exclude setup from interview counts. Skip this prompt if the creator has already specified how to save or an applicable standing instruction settles it.
 
-Where should I save your design decisions as we go?
+Where should I save your ideas and design decisions as we go?
 
 **1. Use my docs** - Update the relevant sections in `docs/GDD.md` using your structure.
 
@@ -65,7 +65,7 @@ Wait for one choice. A plain “yes” to saving with multiple possible destinat
 
 If there is no project or writing is unavailable, explain the chat-only limitation once and proceed. Honor explicit read-only requests immediately. Keep all saved information in the chosen project documentation. Never create separate memory, preference or interview state files, change Git settings or commit the creator's notes.
 
-When the creator opts into saving, tell them once in the next turn. “I’ll save each decision before the next question. Once we leave the interview, I’ll stop updating the docs. Run Scan later to check for changes.” Skip repeated reminders during navigation. The skill runs on request only. Never add background monitoring or instructions for other agents.
+When the creator opts into saving, tell them once in the next turn. “I’ll save ideas and decisions as we go, with ideas marked as tentative. Once we leave the interview, I’ll stop updating the docs. Run Scan later to check for changes.” Skip repeated reminders during navigation. The skill runs on request only. Never add background monitoring or instructions for other agents.
 
 ### Preview the files
 
@@ -146,7 +146,7 @@ Keep a small decision tree for this topic. Track the current decision, what depe
    - **Edge cases** - What happens on failure, repetition, or the strongest exploit? Pick the single case most likely to break the intended experience.
    - **Consequences** - What does this change about the next choice or another connected system? For upgrades, compare the same situation before and after. For scope, remove the feature mentally. Defer unrelated polish unless a cue is essential to testing the action.
 3. **Ask in the format below.** Increment the question number within the topic. Keep each turn to a few lines. Offer a specific recommendation and its main cost when the goal is clear. Phrase one decision so “yes” accepts exactly that rule. If the goal itself is unclear, ask a neutral contrast first and omit the recommendation. Accept other answers.
-4. **Process the reply before advancing.** Record only what the creator chose. Clarify an ambiguous answer on the same branch. A rejection changes the proposal. An accepted tradeoff ends that objection. Treat “you pick” as provisional unless decision authority is explicit. If an answer changes an earlier rule, reopen only affected decisions. Follow the creator’s chosen direction.
+4. **Process the reply before advancing.** Only mark a rule as decided when the creator chooses it. Clarify an ambiguous answer on the same branch. A rejection changes the proposal. An accepted tradeoff ends that objection. Treat “you pick” as provisional unless decision authority is explicit. If an answer changes an earlier rule, reopen only affected decisions. Follow the creator’s chosen direction.
 5. **Explain the next move.** Stay with a direct follow-up if the answer leaves the same rule ambiguous, exploitable or impossible to test. Say why in one sentence tied to the answer. When the core rule is clear and the next question would add optional detail or cross into a different system, show a short review with a real choice of direction. Name what going deeper would settle and why the neighboring topic matters. Recommend one. Never silently switch topics or keep drilling just to fill stages. Honor a direct choice immediately, carrying the relevant rule into the next question. Preserve unfinished branches by topic.
 6. **Close or park.** A topic is ready when you can describe ordinary play, the most important exception and the resulting next choice without guessing at consequential rules. If play must decide, give the smallest comparison and the observation favoring each outcome. Park dependent questions and finish any independent ones. Update the GDD. Summarize the rule, cost and any open test in a few lines. Use the review below.
 
@@ -208,7 +208,8 @@ With permission, save when the record meaningfully changes. Combine changes from
 
 - Update confirmed rules, corrections and meaningful discovery facts in place. Include reasons when known. Resolve answered questions and record explicit deferrals or agreed playtests separately from settled rules.
 - Include the next consequential open question in that update when useful for resuming. Opening a topic or asking a follow-up alone does not trigger a write.
-- Keep brainstorming in chat unless the creator wants an idea retained. Mark it tentative in the relevant section of the design doc. Never create a separate proposals or ideas file.
+- During brainstorming, automatically save each distinct game idea the creator suggests, builds on or asks to keep, even when they say “maybe” or leave it undecided. Include ideas from the opening message once saving is authorized. Honor requests to leave something out. Skip suggestions from the agent that the creator hasn’t picked up.
+- Keep a brief **Ideas to explore** note under the relevant topic. Merge refinements in place. On acceptance, move the idea into the agreed rules. On rejection, remove it from active ideas. Never treat tentative ideas as requirements, missing features or evidence of drift. Never create a separate proposals or ideas file.
 - Skip unchanged answers, navigation alone, setup preferences and interview counters. Do not rewrite a file or touch dates just because the skill ran.
 
 Verify each edit by reading back the affected passage. Link the destination after the first successful save and at review. If a write or verification fails, say what remains unverified immediately and give the exact Markdown with its intended heading. Never silently switch locations. In chat only, give concise copyable notes at review and on exit without asking to save again.
