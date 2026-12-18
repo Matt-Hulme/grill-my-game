@@ -158,7 +158,7 @@ Keep a small decision tree for this topic. Track the current decision, what depe
 5. **Explain the next move.** Stay with a direct follow-up if the answer leaves the same rule ambiguous, exploitable or impossible to test. Say why in one sentence tied to the answer. When the core rule is clear and the next question would add optional detail or cross into a different system, show a short review with a real choice of direction. Name what going deeper would settle and why the neighboring topic matters. Recommend one. Never silently switch topics or keep drilling just to fill stages. Honor a direct choice immediately, carrying the relevant rule into the next question. Preserve unfinished branches by topic.
 6. **Close or park.** A topic is ready when you can describe ordinary play, the most important exception and the resulting next choice without guessing at consequential rules. If play must decide, give the smallest comparison and the observation favoring each outcome. Park dependent questions and finish any independent ones. Update the GDD. Summarize the rule, cost and any open test in a few lines. Use the review below.
 
-Show the topic, question number and stage together. Reserve counts for the review. Count distinct decisions in this topic during the interview once each. A stage can take several questions. Show the full stage list only on request. Keep the question and recommendation to one short sentence each.
+Show the topic, question number and stage together. Reserve counts for the review. Count distinct decisions in this topic during the interview once each. A stage can take several questions. Show the full stage list only on request. Keep the question and recommendation to one short sentence each. Bold the question.
 
 ### Grill My Game · Drill
 
@@ -166,7 +166,7 @@ Show the topic, question number and stage together. Reserve counts for the revie
 
 You want the last cast to feel risky. Right now I can just use a tiny minnow.
 
-Should the monster only take your best fish as bait?
+**Should the monster only take your best fish as bait?**
 
 👉 **My pick: Yes**, because even a full boat leaves you with something to lose.
 
